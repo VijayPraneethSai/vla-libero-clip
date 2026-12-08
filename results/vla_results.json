@@ -1,0 +1,15 @@
+{
+  "dataset": "lerobot/libero_10",
+  "num_episodes": 379,
+  "num_frames": 101469,
+  "train_frames": 81439,
+  "test_frames": 20030,
+  "split": "by episode -- test episodes fully unseen during training",
+  "model": "frozen CLIP (openai/clip-vit-base-patch32) + 3-layer MLP action head, trained from scratch",
+  "naive_baseline_test_mse_normalized": 0.9726,
+  "model_test_mse_normalized": 0.3676,
+  "relative_improvement_over_baseline_pct": 62.2,
+  "per_dim_model_mse": [0.3111, 0.1749, 0.2520, 0.6384, 0.7331, 0.3004, 0.1636],
+  "per_dim_baseline_mse": [0.8655, 1.0376, 1.0519, 0.9335, 0.9452, 0.9721, 1.0026],
+  "note": "MSE in per-dimension z-scored units (normalized by TRAIN action std), on fully held-out test EPISODES never seen in training. Baseline = always predicting the per-dimension training-mean action."
+}
